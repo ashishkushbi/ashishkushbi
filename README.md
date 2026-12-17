@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Ashish Kushwaha</h1>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=3860B2&center=true&vCenter=true&width=600&lines=Power+Platform+Developer;Data+Analytics+Enthusiast)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Data+Analyst;Power+Platform+Developer+;Power+Apps+%7C+Power+Automate+%7C+Power+BI+;Exploring+Microsoft+Fabric+%26+Data+Engineering)](https://git.io/typing-svg)
 
 ---
 
